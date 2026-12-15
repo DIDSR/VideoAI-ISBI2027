@@ -24,7 +24,7 @@ title: Schedule
 
   <!-- Session 1: Morning Session (8:00 AM -12:00 PM) -->
   <section class="session session-keynotes">
-    <h4 style="color: #2c3e50;">Session 1 — Medical Video AI Assessment (Moderator: Dr. Feng Yang, Maria Zuluaga)</h4>
+    <h4 style="color: #2c3e50;">Morning Session (Moderator: Dr. Feng Yang)</h4>
 
     <table style="width: 100%; border-collapse: collapse;">
       <thead>
@@ -38,7 +38,7 @@ title: Schedule
         <tr>
           <td style="padding: 8px;">08:00–08:05 AM</td>
           <td style="padding: 8px;">Introduction</td>
-          <td style="padding: 8px;">Dr. Feng Yang</td>
+          <td style="padding: 8px;">Dr. Feng Yang, Dr. Maria Zuluaga</td>
         </tr>
         <tr>
           <td style="padding: 8px;">08:05–08:55 AM</td>
@@ -48,7 +48,7 @@ title: Schedule
         <tr>
           <td style="padding: 8px;">8:55AM–9:55PM</td>
           <td style="padding: 8px;">
-            <li><strong>Oral presentations:</strong></li>
+            <li><strong>Oral presentations - part 1:</strong></li>
             <!--<li>Paper 1: Assessing Polyp Detection Delay Using Tracklets</li>
             <li>Paper 2: Beyond AUROC: Evaluating Temporal Stability, False Positive Load, and Uncertainty Calibration in Capsule Endoscopy Video AI</li>
             <li>Paper 3: Uncertainty-Quantified and Explainable Age- and Sex-Aware Contrastive Learning for Knee Osteoarthritis Classification</li>-->
