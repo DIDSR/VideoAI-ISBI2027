@@ -59,17 +59,17 @@ HEADER STYLING
 ***************/
 
 .header {
-	height: 26em;
-	position: relative;
+	height: auto;        /* ← was 26em, change to auto */
+	padding-bottom: 0;   /* ← remove bottom padding */
 	//padding-top: 13em;
-	padding-bottom: 2em;
+	//padding-bottom: 2em;
 
 	.container {
 		position: relative;
-		top: 50%;
-		transform: translateY(-50%);
-		max-width: 800px;
-		overflow: hidden;
+		top: auto;           /* ← was 50% */
+		transform: none;     /* ← remove the translateY */
+		max-width: 100%;     /* ← full width */
+		overflow: visible;   /* ← was hidden, this was clipping the nav! */
 	}
 
 	h1 {
