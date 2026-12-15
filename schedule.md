@@ -48,7 +48,7 @@ title: Schedule
         <tr>
           <td style="padding: 8px;">8:55AM–9:55PM</td>
           <td style="padding: 8px;">
-            <li><strong>Oral presentations - part 1:</strong></li>
+            <li><strong>Oral presentations - part 1</strong></li>
             <!--<li>Paper 1: Assessing Polyp Detection Delay Using Tracklets</li>
             <li>Paper 2: Beyond AUROC: Evaluating Temporal Stability, False Positive Load, and Uncertainty Calibration in Capsule Endoscopy Video AI</li>
             <li>Paper 3: Uncertainty-Quantified and Explainable Age- and Sex-Aware Contrastive Learning for Knee Osteoarthritis Classification</li>-->
@@ -74,7 +74,7 @@ title: Schedule
         <tr>
           <td style="padding: 8px;">11:00–11:50 AM</td>
           <td style="padding: 8px;"><strong>Keynote 3:</strong> TBA</td>
-          <td style="padding: 8px;">Dr. TBA (LMU Munich)</td>
+          <td style="padding: 8px;">Dr. TBA (Industry)</td>
         </tr>
         <tr>
           <td style="padding: 8px;">11:50AM–1:00 PM</td>
@@ -93,7 +93,7 @@ title: Schedule
       <tr>
           <td style="padding: 8px;">2:00PM–3:00PM</td>
           <td style="padding: 8px;">
-            <li><strong>Oral presentations - part 2:</strong></li>
+            <li><strong>Oral presentations - part 2</strong></li>
           </td>
           <td style="padding: 8px;">
           <ul style="margin:0; padding-left:18px;">
@@ -105,7 +105,7 @@ title: Schedule
         <tr>
           <th style="text-align: left; padding: 8px; border-bottom: 1px solid #ddd; width: 18%;">Time</th>
           <th style="text-align: left; padding: 8px; border-bottom: 1px solid #ddd;">Title</th>
-          <th style="text-align: left; padding: 8px; border-bottom: 1px solid #ddd; width: 30%;">Authors</th>
+          <th style="text-align: left; padding: 8px; border-bottom: 1px solid #ddd; width: 30%;">Panelists</th>
         </tr>
       </thead>
       <tbody>
