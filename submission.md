@@ -102,7 +102,7 @@ The development and evaluation of medical video AI also depend on suitable data.
   </section>
 
   <footer style="text-align: center; margin-top: 2em;">
-    <p>— Medical Video AI Assessment and Uncertainty Quantification Workshop Team</p>
+    <p>— Evaluation of Medical Video AI Workshop Team</p>
   </footer>
 
 </div>
