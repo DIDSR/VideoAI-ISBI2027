@@ -17,6 +17,6 @@ This workshop will examine emerging methodologies through three directions: (1) 
 
     While this workshop will focus on medical video AI systems, assessment many of the concepts generalize to other device types. 
  
- Reach out to us at: <a href="mailto:videoai.isbi2026@gmail.com">videoai.isbi2026@gmail.com</a><br>
+ Reach out to us at: <a href="mailto:videoai2027.isbi@gmail.com">videoai2027.isbi@gmail.com</a><br>
 
 </div>
