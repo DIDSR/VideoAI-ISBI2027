@@ -29,7 +29,7 @@ title: Organizers
     
     <h4 class="pageTitle" style="color: #2c3e50;">  Questions? </h4>
     <div style="text-align: center;">
-      Reach out to us at: <a href="mailto:videoai.isbi2026@gmail.com">videoai.isbi2026@gmail.com</a>
+      Reach out to us at: <a href="mailto:videoai2027.isbi@gmail.com">videoai2027.isbi@gmail.com</a>
     </div>
 
 </div>
