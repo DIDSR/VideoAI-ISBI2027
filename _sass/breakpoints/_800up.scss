@@ -136,11 +136,11 @@ MENU STYLING
 
 	.nav-collapse {
 		//position: relative;
-		position: absolute;
-        bottom: 0.5rem;   // distance from bottom of image
-        left: 50%;
-    	transform: translateX(-50%);   // centers it 
-		max-height: none;
+		//position: absolute;
+        //bottom: 0.5rem;   // distance from bottom of image
+        //left: 50%;
+    	//transform: translateX(-50%);   // centers it 
+		//max-height: none;
 
 		&.closed {
 			max-height: none;
