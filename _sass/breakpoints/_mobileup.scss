@@ -203,8 +203,8 @@ HEADER STYLING
 	background-size: cover;     
 	background-position: center center;
 	color: black;
-	padding: 5rem 0 0 0;      // ⬅ adds vertical space above & below the title
-	height: auto;         // allow content to define height (recommended)
+	padding: 0;      // ⬅ adds vertical space above & below the title
+	height: 50vw;         // allow content to define height (recommended)
 	//padding: 0;
 	//height: 10em;
 	overflow: visible;    /* ← add this */
