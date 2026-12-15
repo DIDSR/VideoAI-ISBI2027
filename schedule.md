@@ -38,26 +38,27 @@ title: Schedule
         <tr>
           <td style="padding: 8px;">08:00–08:05 AM</td>
           <td style="padding: 8px;">Introduction</td>
-          <td style="padding: 8px;">Dr. Feng Yang, Dr. Maria A. Zuluaga</td>
+          <td style="padding: 8px;">Dr. Feng Yang</td>
         </tr>
         <tr>
           <td style="padding: 8px;">08:05–08:55 AM</td>
-          <td style="padding: 8px;"><strong>Keynote 1</strong>: Regulatory Science Tools for Accelerating AI Model Development and Evaluation</td>
-          <td style="padding: 8px;">Dr. Feng Yang (US. FDA)</td>
+          <td style="padding: 8px;"><strong>Keynote 1</strong>: Assessment and Validation of Surgical Video AI (final title to be announced)</td>
+          <td style="padding: 8px;">Prof. Dr. Lena Maier-Hein (German Cancer Research Center (DKFZ))</td>
         </tr>
         <tr>
           <td style="padding: 8px;">8:55AM–9:55PM</td>
           <td style="padding: 8px;">
             <li><strong>Oral presentations:</strong></li>
-            <li>Paper 1: Assessing Polyp Detection Delay Using Tracklets</li>
+            <!--<li>Paper 1: Assessing Polyp Detection Delay Using Tracklets</li>
             <li>Paper 2: Beyond AUROC: Evaluating Temporal Stability, False Positive Load, and Uncertainty Calibration in Capsule Endoscopy Video AI</li>
-            <li>Paper 3: Uncertainty-Quantified and Explainable Age- and Sex-Aware Contrastive Learning for Knee Osteoarthritis Classification</li>
+            <li>Paper 3: Uncertainty-Quantified and Explainable Age- and Sex-Aware Contrastive Learning for Knee Osteoarthritis Classification</li>-->
           </td>
           <td style="padding: 8px;">
           <ul style="margin:0; padding-left:18px;">
-            <li>Paper 1: Samuel Gussman-Toh</li>
+          <li>To be announced</li>
+            <!--<li>Paper 1: Samuel Gussman-Toh</li>
             <li>Paper 2: Krispian Lawrence</li>
-            <li>Paper 3: Ahmad P. Tafti</li>
+            <li>Paper 3: Ahmad P. Tafti</li>-->
           </ul>
         </td>
         </tr>
@@ -67,13 +68,13 @@ title: Schedule
         </tr>
         <tr>
           <td style="padding: 8px;">10:10–11:00 AM</td>
-          <td style="padding: 8px;"><strong>Keynote 2:</strong>Live AI in Endoscopy: Real-Time Performance, Uncerainty, and Clinical Impact</td>
-          <td style="padding: 8px;">Dr. Nhan Ngo Dinh (President of COSMO MedTech AI)</td>
+          <td style="padding: 8px;"><strong>Keynote 2: Generation and Evaluation of Synthetic video data (final title TBA)</strong></td>
+          <td style="padding: 8px;">Dr. Gilberto Ochoa-Ruiz (University of Monterrey, Mexico)</td>
         </tr>
         <tr>
           <td style="padding: 8px;">11:00–11:50 AM</td>
-          <td style="padding: 8px;"><strong>Keynote 3:</strong> Uncertainty Quantification in Medical AI: From Aleatoric to Epistemic</td>
-          <td style="padding: 8px;">Dr. Eyke Hüllermeier (LMU Munich)</td>
+          <td style="padding: 8px;"><strong>Keynote 3:</strong> TBA</td>
+          <td style="padding: 8px;">Dr. TBA (LMU Munich)</td>
         </tr>
         <tr>
           <td style="padding: 8px;">11:50AM–1:00 PM</td>
@@ -85,10 +86,22 @@ title: Schedule
 
   <!-- Session 2: Afternoon Session (1:00-2:00 PM)-->
   <section class="session session-posters">
-    <h4 style="color: #2c3e50;">Session 2 — Panel Discussion (Moderator: Dr. Feng Yang)</h4>
+    <h4 style="color: #2c3e50;">Afternoon Session (Moderator: Dr. Maria Zuluagua)</h4>
 
     <table style="width: 100%; border-collapse: collapse;">
       <thead>
+      <tr>
+          <td style="padding: 8px;">2:00PM–3:00PM</td>
+          <td style="padding: 8px;">
+            <li><strong>Oral presentations - part 2:</strong></li>
+          </td>
+          <td style="padding: 8px;">
+          <ul style="margin:0; padding-left:18px;">
+          <li>To be announced</li>
+          </ul>
+        </td>
+        </tr>
+      
         <tr>
           <th style="text-align: left; padding: 8px; border-bottom: 1px solid #ddd; width: 18%;">Time</th>
           <th style="text-align: left; padding: 8px; border-bottom: 1px solid #ddd;">Title</th>
@@ -97,15 +110,10 @@ title: Schedule
       </thead>
       <tbody>
         <tr>
-          <td style="padding: 8px;">1:00–2:00 PM </td>
+          <td style="padding: 8px;">2:00–3:00 PM </td>
           <td style="padding: 8px;"><strong>Panel Discussion:</strong> From Challenges to Innovation: Advancing Medical AI from Research to Real-World Impact</td>
           <td style="padding: 8px;">
-            <li>Prof. Dinggang Shen: Professor and Founding Dean, School of BME, ShanghaiTech University; Co-CEO, United Imaging Intelligence</li>
-            <li>Dr. Nhan Ngo Dinh: Presidente at Cosmo MedTech AI</li>
-            <li>Dr. Eyke Hüllermeier: Professor at the Institute of Informatics at LMU Munich</li>
-            <li>EngD. Shakith Fernando: Senior Medical AI Architect, Philips</li>
-            <li>Dr. Hongxu Yang: AI Scientist at GE Healthcare</li>
-            <li>Dr. Maria A. Zuluaga: Professor at EURECOM, France</li>
+            <li>TBA</li>
           </td>
         </tr>
         
@@ -115,7 +123,7 @@ title: Schedule
 
 
   <footer style="text-align: center; margin-top: 2em;">
-    <p>— Medical Video AI Assessment and Uncertainty Quantification Workshop Team</p>
+    <p>— Evaluation of Medical Video AI Workshop Team</p>
   </footer>
 
 </div>
