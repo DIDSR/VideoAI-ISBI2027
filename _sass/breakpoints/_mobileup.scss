@@ -74,6 +74,8 @@ MENU STYLING
 	padding: 0.8rem 1rem;
 	text-align: center;
 	border-bottom: 2px solid #4a0072;
+	position: relative;    /* ← add this */
+	z-index: 100;          /* ← add this */
 
 	ul {
 		list-style: none;
@@ -194,10 +196,11 @@ HEADER STYLING
 	background-size: cover;     
 	background-position: center center;
 	color: black;
-	padding: 5rem 0;      // ⬅ adds vertical space above & below the title
+	padding: 5rem 0 0 0;      // ⬅ adds vertical space above & below the title
 	height: auto;         // allow content to define height (recommended)
 	//padding: 0;
 	//height: 10em;
+	overflow: visible;    /* ← add this */
 
 	.container {
 		padding: 0;
