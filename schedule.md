@@ -8,11 +8,11 @@ title: Schedule
   <section class="schedule-intro">
     <h4 class="pageTitle" style="color: #2c3e50;">Workshop Schedule</h4>
     <p>
-      <strong>Medical Video AI Assessment and Uncertainty Quantification: Bridging Research and Practice</strong>
+      <strong>Evaluation of Medical Video AI: From Acquisition to Performance Assessment and Synthetic Video Generation Pipelines</strong>
       <br/>
-      <strong>Date:</strong> April 9, 2026
+      <strong>Date:</strong> May 25, 2027
       <br/>
-      <strong>Location:</strong> Room 16, ExCel London
+      <strong>Location:</strong> SwissTech Convention Center (Room TBA)
     </p>
   </section>
 
