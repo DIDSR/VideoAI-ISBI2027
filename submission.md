@@ -98,7 +98,7 @@ The development and evaluation of medical video AI also depend on suitable data.
   <!-- Contact -->
   <section class="contact">
     <h4 style="color: #2c3e50;">Questions?</h4>
-    <p>Reach us at <a href="mailto:videoai.isbi2026@gmail.com">videoai.isbi2026@gmail.com</a></p>
+    <p>Reach us at <a href="mailto:videoai2027.isbi@gmail.com">videoai2027.isbi@gmail.com</a></p>
   </section>
 
   <footer style="text-align: center; margin-top: 2em;">
