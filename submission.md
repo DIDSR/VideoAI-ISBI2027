@@ -86,10 +86,10 @@ The development and evaluation of medical video AI also depend on suitable data.
   <section class="important-dates">
     <h4 style="color: #2c3e50;">Important Dates (Anywhere on Earth)</h4>
     <ul>
-    <li><strong>Full paper deadline:</strong> <s>Feb 15, 2026</s> March 8, 2026 </li>
-    <li><strong>Notification of acceptance:</strong> <s>Feb 28, 2026</s> March 11, 2026 </li>
-    <li><strong>Camera-ready deadline:</strong> March 14, 2026 (No deadline extension)</li>
-    <li><strong>Workshop date:</strong> April 9, 2026</li>
+    <li><strong>Full paper deadline:</strong>Feb 28, 2027
+    <li><strong>Notification of acceptance:</strong> March 14, 2027 </li>
+    <li><strong>Camera-ready deadline:</strong> March 21, 2027 </li>
+    <li><strong>Workshop date:</strong> May 25, 2027</li>
     </ul>
   </section>
 
