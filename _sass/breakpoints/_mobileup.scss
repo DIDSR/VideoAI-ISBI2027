@@ -69,43 +69,52 @@ a {
 /***************
 MENU STYLING
 ***************/
-
-.nav-collapse {
-	z-index: 1;
+.top-nav {
+	background-color: #f5f0fa;
+	padding: 0.8rem 1rem;
+	text-align: center;
+	border-bottom: 2px solid #4a0072;
 
 	ul {
+		list-style: none;
 		margin: 0;
 		padding: 0;
-		width: 100%;
-		display: block;
-		list-style: none;
+		display: flex;
+		flex-wrap: wrap;
+		flex-direction: row;
+		justify-content: center;
+		gap: 0.5rem;
+	}
 
-		li {
-			width: 100%;
-			display: block;
-			background: $background-color;
-			border-bottom: 2px solid lighten($background-color, 5%);
+	li {
+		width: auto;        /* override the old width: 100% */
+		display: inline;
+		background: none;
+		border: none;
 
-			a {
-				color: black;
-				text-decoration: none;
-				display: block;
-				padding: 5px 2rem;
+		a {
+			display: inline-block;
+			background-color: #4a0072;
+			color: #ffffff !important;
+			padding: 0.4rem 1.2rem;
+			border-radius: 20px;
+			font-weight: 600;
+			font-size: 0.9rem;
+			text-decoration: none !important;
+			transition: background-color 0.2s ease;
+
+			&:hover {
+				background-color: #7b2fa8;
 			}
 		}
 	}
+
+	li.current a {
+		background-color: #7b2fa8;
+		border: 2px solid #4a0072;
+	}
 }
 
-.js .nav-collapse {
-	clip: rect(0 0 0 0);
-	max-height: 0;
-	position: relative;
-	display: block;
-	overflow: hidden;
-	zoom: 1;
-	clear: both;
-	width: 100%;
-}
 
 .nav-collapse.opened {
 	max-height: 9999px;
