@@ -76,7 +76,13 @@ MENU STYLING
 	border-bottom: 2px solid #4a0072;
 	position: relative;    /* ← add this */
 	z-index: 100;          /* ← add this */
+	width: 100%;           /* ← full page width */
 
+	.container { /* added by yf */
+		max-width: 100%;   /* ← override the 610px limit */
+		padding: 0;
+	}
+	
 	ul {
 		list-style: none;
 		margin: 0;
@@ -86,6 +92,7 @@ MENU STYLING
 		flex-direction: row;
 		justify-content: center;
 		gap: 0.5rem;
+		width: 100%;       /* ← full width */
 	}
 
 	li {
