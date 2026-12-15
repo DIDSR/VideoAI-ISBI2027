@@ -50,7 +50,7 @@ The development and evaluation of medical video AI also depend on suitable data.
   <h4 style="color: #2c3e50;">Paper Format &amp; Submission</h4>
   <p>
     Submissions must be anonymized, use the official
-    <a href="https://biomedicalimaging.org/2026/initial-author-instructions/"
+    <a href="https://biomedicalimaging.org/2027/papers/"
        target="_blank"
        rel="noopener">
       IEEE ISBI format
