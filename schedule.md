@@ -8,7 +8,7 @@ title: Schedule
   <section class="schedule-intro">
     <h4 class="pageTitle" style="color: #2c3e50;">Workshop Schedule</h4>
     <p>
-      <strong>Evaluation of Medical Video AI: From Acquisition to Performance Assessment and Synthetic Video Generation Pipelines</strong>
+      <strong>Evaluation of Medical Video SI/AI: From Acquisition to Performance Assessment and Synthetic Video Generation Pipelines</strong>
       <br/>
       <strong>Date:</strong> May 25, 2027
       <br/>
@@ -111,7 +111,7 @@ title: Schedule
       <tbody>
         <tr>
           <td style="padding: 8px;">2:00–3:00 PM </td>
-          <td style="padding: 8px;"><strong>Panel Discussion:</strong> From Challenges to Innovation: Advancing Medical AI from Research to Real-World Impact</td>
+          <td style="padding: 8px;"><strong>Panel Discussion:</strong> From Challenges to Innovation: Advancing Medical SI/AI from Research to Real-World Impact</td>
           <td style="padding: 8px;">
             <li>TBA</li>
           </td>
