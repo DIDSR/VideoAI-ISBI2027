@@ -123,7 +123,7 @@ title: Schedule
 
 
   <footer style="text-align: center; margin-top: 2em;">
-    <p>— Evaluation of Medical Video AI Workshop Team</p>
+    <p>— Evaluation of Medical Video SI/AI Workshop Team</p>
   </footer>
 
 </div>
